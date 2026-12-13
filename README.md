@@ -81,7 +81,7 @@ flowchart LR
   G --> O[Cited answer]
 ```
 
-Code, not the model, calculates GKI, averages, and changes. [Design details](docs/DESIGN.md)
+Code, not the model, calculates GKI, averages, and changes. [Design details](docs/DESIGN.md) · [Problem, data, and evaluation criteria](docs/PROBLEM-DATA-EVALUATION.md)
 
 ## Observability
 
@@ -164,6 +164,7 @@ arogya-healthcare-assistant/
 ├── data/                      Synthetic PDFs, fasting log, gold and practice questions
 ├── docs/
 │   ├── DESIGN.md              Problem, architecture, and targets
+│   ├── PROBLEM-DATA-EVALUATION.md
 │   ├── EVALUATION.md          Full results, failures, and limits
 │   ├── STAGE-1-START.md       First tracing exercise
 │   ├── VERIFICATION.md        What to check after a change
