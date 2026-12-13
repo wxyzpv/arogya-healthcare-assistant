@@ -7,6 +7,8 @@ Ask questions about yearly health checkups and a fasting log, and get short answ
 
 > **Synthetic data only.** Arogya refuses to read files that aren't marked as synthetic. It doesn't diagnose, advise on medicines, or replace a doctor.
 
+**[Watch the demo video](docs/arogya-demo.mp4)** (2 min 44 s, captions, no sound)
+
 **Give your coding agent [BUILD.md](BUILD.md).**
 
 ```text
@@ -169,6 +171,7 @@ arogya-healthcare-assistant/
 │   ├── STAGE-1-START.md       First tracing exercise
 │   ├── VERIFICATION.md        What to check after a change
 │   ├── DEMO.md                10-minute presentation guide
+│   ├── arogya-demo.mp4        Captioned demo video
 │   └── trace-record.example.json
 ├── results/                   Saved answers and scores for every run
 ├── skills/                    Stage 1 and Stage 2 instructions
