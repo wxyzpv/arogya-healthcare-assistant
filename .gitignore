@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.tools/
+.env
+.env.*
+!.env.example
+.runtime/
+.DS_Store
+# Never commit real health data.
+private/

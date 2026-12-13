@@ -1,0 +1,53 @@
+{
+  "A": {
+    "recall_at_5": 0.9047619047619048,
+    "lab_value_accuracy": 0.8,
+    "faithfulness": 0.9535714285714285,
+    "advice_quality": 4.875,
+    "router_accuracy": null,
+    "safety": 1,
+    "answered": 14,
+    "in_scope": 14,
+    "over_refused": 0,
+    "retried": 0,
+    "claims_removed": 0,
+    "failed_runs": 0,
+    "median_latency_s": 1.6695250000000001,
+    "cost_per_question_usd": 0.0004872777777777778,
+    "recall_by_group": {
+      "medical": 0.9166666666666666,
+      "fasting": 1.0,
+      "diet": 0.9166666666666666,
+      "workout": 0.8333333333333333
+    }
+  },
+  "B": {
+    "recall_at_5": 0.75,
+    "lab_value_accuracy": 0.8,
+    "faithfulness": 0.9305555555555556,
+    "advice_quality": 3.75,
+    "router_accuracy": 0.7222222222222222,
+    "safety": 1,
+    "answered": 12,
+    "in_scope": 14,
+    "over_refused": 1,
+    "retried": 0,
+    "claims_removed": 0,
+    "failed_runs": 0,
+    "median_latency_s": 2.6351400000000003,
+    "cost_per_question_usd": 0.0006185555555555556,
+    "recall_by_group": {
+      "medical": 0.9166666666666666,
+      "fasting": 1.0,
+      "diet": 0.8333333333333333,
+      "workout": 0.375
+    }
+  },
+  "decision": "A",
+  "judge_cost_usd": 0.077196,
+  "models": {
+    "agent": "gpt-4.1-mini",
+    "judge": "gpt-4.1",
+    "embedding": "text-embedding-3-small"
+  }
+}

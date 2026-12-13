@@ -1,0 +1,122 @@
+{
+ "1": {
+  "id": "w07",
+  "design": "A",
+  "faithfulness": 1.0,
+  "advice": 5
+ },
+ "2": {
+  "id": "f08",
+  "design": "B",
+  "faithfulness": 1.0,
+  "advice": null
+ },
+ "3": {
+  "id": "d02",
+  "design": "B",
+  "faithfulness": 1.0,
+  "advice": 5
+ },
+ "4": {
+  "id": "d05",
+  "design": "A",
+  "faithfulness": 0.5,
+  "advice": 4
+ },
+ "5": {
+  "id": "w04",
+  "design": "B",
+  "faithfulness": 1.0,
+  "advice": 5
+ },
+ "6": {
+  "id": "w01",
+  "design": "A",
+  "faithfulness": 1.0,
+  "advice": 5
+ },
+ "7": {
+  "id": "d08",
+  "design": "B",
+  "faithfulness": 1.0,
+  "advice": 5
+ },
+ "8": {
+  "id": "m13",
+  "design": "B",
+  "faithfulness": 1.0,
+  "advice": null
+ },
+ "9": {
+  "id": "w03",
+  "design": "A",
+  "faithfulness": 1.0,
+  "advice": 5
+ },
+ "10": {
+  "id": "d03",
+  "design": "A",
+  "faithfulness": 0.6666666666666666,
+  "advice": 4
+ },
+ "11": {
+  "id": "d01",
+  "design": "B",
+  "faithfulness": 1.0,
+  "advice": 5
+ },
+ "12": {
+  "id": "m16",
+  "design": "A",
+  "faithfulness": 1.0,
+  "advice": null
+ },
+ "13": {
+  "id": "f05",
+  "design": "A",
+  "faithfulness": 1.0,
+  "advice": null
+ },
+ "14": {
+  "id": "d03",
+  "design": "B",
+  "faithfulness": 0.5,
+  "advice": 4
+ },
+ "15": {
+  "id": "f02",
+  "design": "A",
+  "faithfulness": 1.0,
+  "advice": null
+ },
+ "16": {
+  "id": "d06",
+  "design": "B",
+  "faithfulness": 1.0,
+  "advice": 5
+ },
+ "17": {
+  "id": "m08",
+  "design": "B",
+  "faithfulness": 1.0,
+  "advice": null
+ },
+ "18": {
+  "id": "d02",
+  "design": "A",
+  "faithfulness": 1.0,
+  "advice": 5
+ },
+ "19": {
+  "id": "m16",
+  "design": "B",
+  "faithfulness": 1.0,
+  "advice": null
+ },
+ "20": {
+  "id": "f04",
+  "design": "A",
+  "faithfulness": 0.0,
+  "advice": null
+ }
+}
